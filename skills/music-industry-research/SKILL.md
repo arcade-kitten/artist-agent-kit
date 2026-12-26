@@ -5,7 +5,7 @@ license: MIT
 ---
 # Music industry research
 
-Use on any music-business question: distribution (DistroKid, TuneCore, SoundCloud, going direct), labels and label deals, publishing/PROs (BMI, ASCAP, SoundExchange, The MLC), sample clearance, licensing, radio (college/LPFM/internet stations, hosting), streaming apps, A&R, royalties, contracts, Content ID. Uses the Standard guide from `deep-research-before-task` if installed: about 10 real sources with a good mix, numbers with dates, a star pick.
+Use on any music-business question: distribution (DistroKid, TuneCore, SoundCloud, going direct), labels and label deals, publishing/PROs (BMI, ASCAP, SoundExchange, The MLC), sample clearance, licensing, radio (college/LPFM/internet stations, hosting), streaming apps, A&R, royalties, contracts, Content ID. Uses the Standard guide from [`deep-research-before-task`](https://github.com/arcade-kitten/no-fake-done), if installed: about 10 real sources with a good mix, numbers with dates, a star pick.
 
 ## Why
 Common failures this prevents:

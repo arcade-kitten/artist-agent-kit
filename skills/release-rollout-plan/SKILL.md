@@ -7,7 +7,7 @@ license: MIT
 
 Use when the artist drops or re-releases a song, EP, music video or era, or asks "make a release plan", "when should I drop", or "what do I post this week". The plan has to be dead simple to follow from a phone, and the artist hits post themselves.
 
-## 1. Inputs (bundle the missing ones into ONE question, max 3 parts; see `ask-with-question-cards` if installed)
+## 1. Inputs (bundle the missing ones into ONE question, max 3 parts; see [`ask-with-question-cards`](https://github.com/arcade-kitten/adhd-agent-planner), if installed)
 - Which song(s), which artist name, single vs EP vs video.
 - Drop date (default: a Friday with enough lead time for streaming pitching; check the distributor's and Spotify's current pages for lead times; video or SoundCloud can be sooner).
 - Budget (default $0, organic only).

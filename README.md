@@ -8,6 +8,26 @@ Each skill is a plain Markdown playbook an AI coding agent loads when the job ma
 
 Who it's for: Independent artists and producers who use Claude Code, Codex, Cursor or another agent that reads the Agent Skills format, and who want the agent to follow a real studio workflow.
 
+## Before and after
+
+**Before** (without the skill)
+```text
+Artist: How's this mix? Can I release it?
+Agent: Sounds good! Maybe turn up the vocals a bit.
+```
+
+**After** (with [`mix-and-beat-feedback`](skills/mix-and-beat-feedback/SKILL.md))
+
+The agent measures the file locally, listens to the whole mix, compares it with two reference tracks and saves all scores and timestamped notes.
+
+```text
+Agent: 5/10 overall (hook 8, vocals 6, master 5). Hold the release.
+       -11.8 LUFS, -0.2 dBTP, 142 BPM, F# minor. Hook starts at 0:19.
+       At 0:42 the 808 buries the lead. Try raising that line by 2 dB.
+       The peaks are too hot. Set the limiter ceiling to -1.0 dB.
+       I heard a voice tag at 0:01. Do you have permission to use it?
+```
+
 ## Install
 
 One line, works across agents:
